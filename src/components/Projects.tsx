@@ -1,7 +1,21 @@
-
 {/* @ts-expect-error: Props are decided */}
 export default function Projects(props){
       const projectData = [
+        {
+          title: 'ScanUrl',
+          description: 'Unlock Website Intelligence',
+          image: 'https://res.cloudinary.com/deljwxfuf/image/upload/v1756636701/Screenshot_2025-08-31_at_12.38.02_ulqn6v.png',
+          url: 'https://scanurl.bhavukarora.eu/',
+          screenshots: [
+            "https://res.cloudinary.com/deljwxfuf/image/upload/v1756633827/Screenshot_2025-08-31_at_11.45.58_vthdii.png",
+            "https://res.cloudinary.com/deljwxfuf/image/upload/v1756633826/Screenshot_2025-08-31_at_11.46.11_re4ncb.png",
+            "https://res.cloudinary.com/deljwxfuf/image/upload/v1756633826/Screenshot_2025-08-31_at_11.46.19_jdmadj.png",
+            "https://res.cloudinary.com/deljwxfuf/image/upload/v1756633826/Screenshot_2025-08-31_at_11.47.35_kwxx3d.png",
+            "https://res.cloudinary.com/deljwxfuf/image/upload/v1756633826/Screenshot_2025-08-31_at_11.47.47_pjtsfi.png",
+            "https://res.cloudinary.com/deljwxfuf/image/upload/v1756633826/Screenshot_2025-08-31_at_11.47.55_odggrg.png",
+            "https://res.cloudinary.com/deljwxfuf/image/upload/v1756633826/Screenshot_2025-08-31_at_11.48.06_tdbxre.png"
+          ]
+        },
         {
           title: 'Brainly',
           description: 'AI-Powered Second Brain.',
