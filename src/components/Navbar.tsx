@@ -47,7 +47,7 @@ export default function Navbar() {
             </a>
             <Link to="https://www.linkedin.com/in/bhavukarora19/"><Linkedin className='size-4 md:size-6 hover:scale-120 hover:text-blue-500 transition-all duration-100 ease-in-out' /></Link>
             <Link to="https://github.com/bhavukarora64"><GithubIcon className='size-4 md:size-6 hover:scale-120 hover:text-black transition-all duration-100 ease-in-out' /></Link>
-            <Link to="https://x.com/"><TwitterIcon className='size-4 md:size-6 hover:scale-120 hover:text-blue-400 transition-all duration-100 ease-in-out' /></Link>
+            <Link to="https://x.com/bhavukarora64"><TwitterIcon className='size-4 md:size-6 hover:scale-120 hover:text-blue-400 transition-all duration-100 ease-in-out' /></Link>
           </div>
           <div className='flex gap-2 transition-all duration-500 ease-in-out hover:text-transparent hover:bg-clip-text hover:bg-gradient-to-r hover:from-pink-500 hover:to-violet-500'>
             <h1 className='text-2xl md:text-4xl font-medium'>{time}</h1>

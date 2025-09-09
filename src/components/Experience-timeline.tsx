@@ -41,13 +41,13 @@ interface ExperienceProps {
 
 function Experience(props: ExperienceProps) {
   const cardPosition = {
-    left: "absolute left-[-16vh] 2xl:left-[-52vh] top-[8vh] rounded-xl border border-gray-200 bg-white w-60 h-auto shadow-lg hover:shadow-xl transition",
-    right: "absolute left-[-16vh] 2xl:left-[25vh] top-[8vh] rounded-xl border border-gray-200 bg-white w-65 h-auto shadow-lg hover:shadow-xl transition",
+    left: "absolute left-[-16vh] 2xl:left-[-36vh] top-[8vh] rounded-xl border border-gray-200 bg-white w-60 h-auto shadow-lg hover:shadow-xl transition",
+    right: "absolute left-[-16vh] 2xl:left-[18vh] top-[8vh] rounded-xl border border-gray-200 bg-white w-65 h-auto shadow-lg hover:shadow-xl transition",
   };
 
   const arrowPosition = {
-    left: "relative w-44 h-[2px] bg-gradient-to-r from-indigo-400 to-purple-400 absolute top-[13vh] left-[-24.5vh] hidden 2xl:block",
-    right: "relative w-39 h-[2px] bg-gradient-to-r from-indigo-400 to-purple-400 absolute top-[13vh] left-[7vh] hidden 2xl:block",
+    left: "relative w-44 h-[2px] bg-gradient-to-r from-indigo-400 to-purple-400 absolute top-[13vh] left-[-18vh] hidden 2xl:block",
+    right: "relative w-39 h-[2px] bg-gradient-to-r from-indigo-400 to-purple-400 absolute top-[13vh] left-[6.5vh] hidden 2xl:block",
   };
 
   const ciclePosition = {

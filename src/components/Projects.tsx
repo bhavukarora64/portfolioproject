@@ -76,12 +76,12 @@ export default function Projects(props){
             <h1 className='col-span-12 text-5xl  md:text-7xl font-bold text-center mb-16 slide'>Projects</h1>
             {projectData.map((project, index) => {
               return (
-                <div key={index} className='group relative z-10 col-span-12 md:col-span-6 lg:col-span-4 mx-5 sm:mx-0'>
+                <div key={index} className='group relative z-10 col-span-12 md:col-span-6 lg:col-span-4 xl:col-span-3 mx-5 sm:mx-0'>
                   <div onClick={() => (clickhandler(project))} className='bg-white border-2 border-black drop-shadow-xl shadow-black flex items-center w-full h-full rounded-2xl gap-2 p-4 transition-all duration-300 group-hover:-translate-x-1 group-hover:-translate-y-1'>
                       <img src={project.image} className='w-24 h-24 rounded-full' />
                       <div className='flex flex-col'>
                         <p className='font-bold text-xl'>{project.title}</p>
-                        <p className='text-blue-600 text-sm w-38 xl:w-52 '>{project.description}</p>
+                        <p className='text-blue-600 text-sm '>{project.description}</p>
                       </div>
                   </div>
 

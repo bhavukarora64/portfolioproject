@@ -10,10 +10,14 @@ import ProjectModal from './components/ProjectModal';
 import { useState } from 'react';
 import Introduction from './components/Introduction';
 import ExperienceTestimonial from './components/Experience-timeline';
+import Snippets from './components/Snippets';
+import SnippetModal from './components/SnippetModal';
 
 function App() {
   const [visible, setVisible] = useState(false);
   const [projectData, setProjectData] = useState({});
+  const [snippetVisible, setSnippetVisible] = useState(false);
+  const [snippetData, setSnippetData] = useState({});
   
   return (
     <div className='relative'>
@@ -23,6 +27,8 @@ function App() {
       <Floating_Navbar />
       <Projects visible={visible} setVisible={setVisible} setProjectData={setProjectData}/>
       <Principles />
+      <Snippets setSnippetVisible={setSnippetVisible} snippetVisible={snippetVisible} setSnippetData={setSnippetData}/>
+      <SnippetModal setSnippetVisible={setSnippetVisible} snippetVisible={snippetVisible} snippetData={snippetData}/>
       <ExperienceTestimonial />
       <Testimonials />
       <ConnectUs />

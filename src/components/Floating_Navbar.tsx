@@ -27,6 +27,9 @@ function NavbarSelector(){
                 <Link to="experience-section" smooth={true} duration={500} className=" text-sm cursor-pointer transition-all duration-400 ease-in-outter md:flex justify-center items-center hover:bg-black/30 w-auto h-auto p-3">
                     <span>Experience</span>
                 </Link>
+                <Link to="experience-section" smooth={true} duration={500} className=" text-sm cursor-pointer transition-all duration-400 ease-in-outter md:flex justify-center items-center hover:bg-black/30 w-auto h-auto p-3">
+                    <span>Snippets</span>
+                </Link>
                 <Link to="testimonials-section" smooth={true} duration={500} className=" text-sm cursor-pointer transition-all duration-400 ease-in-outter md:flex justify-center items-center hover:bg-black/30 w-auto h-auto p-3">
                     <span>Testimonials</span>
                 </Link>
@@ -56,6 +59,9 @@ export default function Floating_Navbar() {
                     </Link>
                     <Link to="experience-section" smooth={true} duration={500} className="hidden text-sm cursor-pointer transition-all duration-400 ease-in-outter md:flex justify-center items-center hover:bg-black/30 hover:rounded-2xl w-auto h-auto p-3">
                         <span>Experience</span>
+                    </Link>
+                    <Link to="experience-section" smooth={true} duration={500} className="hidden text-sm cursor-pointer transition-all duration-400 ease-in-outter md:flex justify-center items-center hover:bg-black/30 hover:rounded-2xl w-auto h-auto p-3">
+                        <span>Snippets</span>
                     </Link>
                     <Link to="testimonials-section" smooth={true} duration={500} className="hidden text-sm cursor-pointer transition-all duration-400 ease-in-outter md:flex justify-center items-center hover:bg-black/30 hover:rounded-2xl w-auto h-auto p-3">
                         <span>Testimonials</span>

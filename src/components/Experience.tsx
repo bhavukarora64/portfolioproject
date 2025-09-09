@@ -92,7 +92,7 @@ export default function Experience() {
 
         <div ref={currentSlideRef} className="py-72 relative overflow-clip">
                 
-                <h2 id='experience-section' className="text-4xl sm:text-7xl font-bold text-center mb-20">
+                <h2 className="text-4xl sm:text-7xl font-bold text-center mb-20">
                     Experience
                 </h2>
                     {/* Previous Slide  */}
